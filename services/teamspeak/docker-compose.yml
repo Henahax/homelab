@@ -20,7 +20,9 @@ services:
 
   panda:
     container_name: panda
+    image: panda:latest
     build: https://github.com/KaanBahaSever/panda.git#main
+    pull_policy: build
     restart: unless-stopped
     depends_on:
       - teamspeak
